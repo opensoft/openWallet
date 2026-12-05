@@ -21,7 +21,7 @@ leg_role: code
 source_repository: opensoft/openWallet-code
 submodule_path: code
 
-commit: "967604477e573ebdc95b506ca8366c2a3b9bfa3a"
+commit: "e5822660894978ed78c16874e76a93976595f03b"
 revision_kind: commit
 
 digest_algorithm: sha256
@@ -36,7 +36,7 @@ digest_algorithm: sha256
 # <oid>`, so a leg's own pin moving is drift too.
 digest_definition: sorted-ls-tree-r-v1
 digests:
-  tree_sha256: "6d9593e9a19d1a913144e00192f806c3a4b8b8138eb084f46a581a95eb61edd9"
+  tree_sha256: "e45320bfa1cb6181f6fde4ba83ecd460d93a5f0662b4db540e3f0e62418b57c6"
 
 verify_pin: scripts/validate-pins.py
 resync_runbook: "README.md#the-lockstep-invariant"

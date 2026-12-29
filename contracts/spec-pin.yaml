@@ -21,7 +21,7 @@ leg_role: spec
 source_repository: opensoft/openWallet-spec
 submodule_path: spec
 
-commit: "4875b59c424fef04932481a81441c87ae4d01502"
+commit: "5ed95a52a24a66fdbe0bafe0765f7ed4b2501668"
 revision_kind: commit
 
 digest_algorithm: sha256
